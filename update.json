@@ -1,8 +1,8 @@
 {
   "versionCode": 19,
-  "size": 66189,
-  "notes": "Экспорт/импорт настроек, обновление из приложения, очистка логов.",
-  "sha256": "df59a5c8f5076d074b52c78ed095118c672d270119b215a4e8ee95a7e5c4e350",
   "versionName": "1.9",
-  "apkUrl": "https://github.com/Satanyuga/TV-updates/releases/download/v1.9/TV_v19.apk"
+  "apkUrl": "https://github.com/Satanyuga/TV-updates/releases/download/v1.9/TV_v19.apk",
+  "sha256": "5854ad0d9c37804f79cfadc1a350d75ed6b477222c36032b737dd72dc7035e1c",
+  "size": 66189,
+  "notes": "Экспорт/импорт настроек, обновление из приложения, очистка логов, защита от зависаний при долгом просмотре."
 }
